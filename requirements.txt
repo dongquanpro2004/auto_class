@@ -1,0 +1,12 @@
+# Web UI
+streamlit==1.32.0
+
+# Xử lý File 
+pandas==2.2.0
+openpyxl==3.1.2             # Bắt buộc để Pandas đọc/ghi file .xlsx
+python-docx==1.1.0
+
+# AI Core
+sentence-transformers==2.3.1
+faiss-cpu==1.7.4            # Dùng bản CPU để chạy trên mọi máy tính văn phòng
+numpy==1.26.4
